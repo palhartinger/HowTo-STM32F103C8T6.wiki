@@ -12,7 +12,8 @@ There is a lot of options to choose. I doesn't wan to rewrite all the sentences 
 2. The mbed way:
    The mbed project is similar to Arduino, but have an online cloud IDE, which is great, because yo doesn't   need to setting up a ToolChains, backups... Have also some disadvantages, and for me, the main disadvantage is that doesn't support the STM32F103C8T6. So, if you still want to use mbed i recommend it to choose an STM32F103RBT6 whic is compatibile with ST Nucleo F103RB board.
 
-   http://http://mbed.org/
+   http://mbed.org/
+
 
 
    
