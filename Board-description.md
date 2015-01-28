@@ -4,4 +4,4 @@ On the picture below is the description of the pins and components of this littl
 
 If you want to program this chip you can use an USB to TTL converter. I recommend one, like this on the picture below, because it has a lot of other signal, which may be beneficial in the future. For now i am using the one with CH340G chip on it and it works perfectly.
 
-[[images/cp2014.jpg]]
+[[www.dropbox.com/s/xjfvpn3o4itznvi/cp2014.jpg]]
