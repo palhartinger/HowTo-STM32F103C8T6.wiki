@@ -33,7 +33,7 @@ I recommend the following structure:
 2. In the eclipse go to Help => Install New Software... => click Add => Archive and select the downloaded archive (my is ilg.gnuarmeclipse.repository-2.5.1-201412191510.zip). Select all and confirm all.
 3. Install coreutils in to the directory mention above
 4. When you created a new project must select the bin directory of your toolchain. (_New => C Project => STM32F103 C/C++ Project => .... => **Cross GNU ARM ToolChain** => Finish_)
-
+[[images/eclipse_toolchain_path.png]]
 Now you have the basic eclipse environment for embbeded arm developement up and running.
 
 [Video] (www.youtube.com/watch?v=kjvqySyNw20)
