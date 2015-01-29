@@ -4,6 +4,7 @@ To start working, there is a hard work that has to be done. Read a lot of docume
 http://www.embeddedrelated.com/showarticle/453.php
 
 **The Tilen Majerle pages:**
+
 https://github.com/MaJerle/stm32f429
 
 http://stm32f4-discovery.com
