@@ -24,10 +24,10 @@ Install (extract) Eclipse in some directory. Be aware that coreutils path doesn'
 I recommend the following structure: 
 
     c:\embedded_dev
-        \Eclipse
-        \ToolChain
-        \CoreUtils
-        \WorkSpace
+       \Eclipse
+       \ToolChain
+       \CoreUtils
+       \WorkSpace
 
 1. After install, put the shortcut of eclipse to your desktop and run the app. Create the WorkSpace in the directory as shown in the recommended directory structure.
 2. In the eclipse go to Help => Install New Software... => click Add => Archive and select the downloaded archive (my is ilg.gnuarmeclipse.repository-2.5.1-201412191510.zip). Select all and confirm all.
