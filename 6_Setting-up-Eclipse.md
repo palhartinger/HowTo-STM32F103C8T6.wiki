@@ -24,12 +24,16 @@ Install (extract) Eclipse in some directory. Be aware that coreutils path doesn'
 I recommend the following structure: 
 
     c:\embedded_dev
-          \eclipse
+          \Eclipse
           \ToolChain
-          \coreutils
-          \Workspace
+          \CoreUtils
+          \WorkSpace
 
+1. After install, put the shortcut of eclipse to your desktop and run the app. Create the WorkSpace in the directory as shown in the recommended directory structure.
+2. In the eclipse go to Help => Install New Software... => click Add => Archive and select the downloaded archive (my is ilg.gnuarmeclipse.repository-2.5.1-201412191510.zip). Select all and confirm all.
+3. Install coreutils in to the directory mention above
+4. When you created a new project must select the bin directory of your toolchain. (_New => C Project => STM32F103 C/C++ Project => .... => **Cross GNU ARM ToolChain** => Finish_)
 
-
+Now you have the basic eclipse environment for embbeded arm developement up and running.
 
 [Video] (www.youtube.com/watch?v=kjvqySyNw20)
