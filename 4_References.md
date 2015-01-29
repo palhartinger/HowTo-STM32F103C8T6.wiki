@@ -5,6 +5,7 @@ http://www.embeddedrelated.com/showarticle/453.php
 
 **The Tilen Majerle pages:**
 https://github.com/MaJerle/stm32f429
+
 http://stm32f4-discovery.com
 
 **A little more advanced how to:**
