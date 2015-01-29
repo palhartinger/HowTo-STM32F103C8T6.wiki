@@ -35,6 +35,6 @@ I recommend the following structure:
 4. When you created a new project must select the bin directory of your toolchain. (_New => C Project => STM32F103 C/C++ Project => .... => **Cross GNU ARM ToolChain** => Finish_)
 [[images/eclipse_toolchain_path.png]]
 
-Now you have the basic eclipse environment for embbeded arm developement up and running.
+Now you have the basic eclipse environment for embbeded arm developement up and running. When i receive the st-link v2 programmer/debugger i will show how to install and setup an programming and debugguing environment in eclipse.
 
 [Video] (www.youtube.com/watch?v=kjvqySyNw20)
