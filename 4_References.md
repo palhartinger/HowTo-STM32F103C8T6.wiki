@@ -17,4 +17,4 @@ https://www.dropbox.com/s/bsdoke20k1s05ve/Definitive_Guide_To_The_ARM_Cortex_M3.
 http://www.st.com/web/en/resource/technical/document/datasheet/CD00161566.pdf
 
 **The pinouts, that i created, but it is not 100% correct.**
-https://www.dropbox.com/s/soybns8i0zdp8e8/stm32f103c8t6_pinout.png
+[[images/stm32f103c8t6_pinout.png]]
