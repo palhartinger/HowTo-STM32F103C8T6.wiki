@@ -30,11 +30,15 @@ This will work on STM32F103C8T6 board. It also works on others, but they have UA
 
 * We need to connect our USB to UART converter with STM32F103C8T6 device.
    * STM32F4 supports many UART combination.
+
       * uart1 => TX: PA9; RX: PA10 (I tested with these pins, and works.)
+
       * uart2 => TX: PA02; RX: PA03 
+
       * uart3 => TX: PB10; RX: PB11
 
       * Connect TX of STM32F103C8T6 with RX of converter and RX of STM32F103C8T6 with TX of converter.
+
 * Let’s go back to out flash loader.
 * Leave settings as they are, just change “Port Name“, to your port name. My is COM3.
    * Hit “Next”
